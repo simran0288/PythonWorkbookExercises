@@ -1,0 +1,9 @@
+cost_of_one_bread = 3.49
+discount_day_old_bread = 0.6
+number_of_day_old_bread = int(input('Please enter the number of day old breads purchased: '))
+regular_price = cost_of_one_bread*number_of_day_old_bread
+discount = regular_price*discount_day_old_bread
+total = regular_price-discount
+print(f'Regular price of bread     = ${regular_price:5.2f}\n'
+      f'Discount for day old bread = ${discount:5.2f}\n'
+      f'Total price                = ${total:5.2f}')
